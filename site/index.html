@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Songo, uma viagem pelo som</title>
+<meta name="description" content="Atravesse uma terra feita de instrumentos, do primeiro toque no tambor ao sulco do disco. No final, quem toca é você.">
+<meta name="theme-color" content="#3a1244">
+<meta property="og:title" content="Songo, uma viagem pelo som">
+<meta property="og:description" content="Atravesse uma terra feita de instrumentos. No final, quem toca é você.">
+<meta property="og:type" content="website">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/chango.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="arte.js" defer></script>
+<script src="viagem.js" defer></script>
+<script src="tambor.js" defer></script>
+</head>
+<body>
+<a class="pular" href="#toque">Pular para o tambor</a>
+
+<header class="topo">
+  <a class="marca" href="#tambores">Songo</a>
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="cenas">Cenas</button>
+  <nav id="cenas" aria-label="Cenas">
+    <a href="#tambores">Tambores</a>
+    <a href="#cordas">Cordas</a>
+    <a href="#mar">Mar</a>
+    <a href="#cidade">Cidade</a>
+    <a href="#disco">Disco</a>
+    <a href="#toque">Toque</a>
+  </nav>
+</header>
+
+<main>
+  <div id="viagem">
+    <div class="palco">
+      <section class="cena" id="tambores" data-cena="tambores">
+        <div class="arte" aria-hidden="true"></div>
+        <h1 class="titulo">Songo</h1>
+        <div class="texto">
+          <p class="fala">Todo som começa com um toque. Role para seguir este.</p>
+        </div>
+      </section>
+      <section class="cena" id="cordas" data-cena="cordas">
+        <div class="arte" aria-hidden="true"></div>
+        <div class="texto">
+          <h2>A corda responde</h2>
+          <p>Ela vai e volta 110 vezes por segundo. É tão rápido que o olho vê um borrão e o ouvido escuta um lá.</p>
+        </div>
+      </section>
+      <section class="cena" id="mar" data-cena="mar">
+        <div class="arte" aria-hidden="true"></div>
+        <div class="texto">
+          <h2>O ar vira mar</h2>
+          <p>O som viaja em ondas, a uns 343 metros por segundo. Dentro d’água, corre mais de quatro vezes mais rápido.</p>
+        </div>
+      </section>
+      <section class="cena" id="cidade" data-cena="cidade">
+        <div class="arte" aria-hidden="true"></div>
+        <div class="texto">
+          <h2>A cidade aumenta</h2>
+          <p>Um cone de papel empurra o ar, e a rua inteira escuta. Quanto mais grave, mais ele precisa se mexer.</p>
+        </div>
+      </section>
+      <section class="cena" id="disco" data-cena="disco">
+        <div class="arte" aria-hidden="true"></div>
+        <div class="texto">
+          <h2>O disco guarda</h2>
+          <p>Tudo o que você ouviu cabe num risco só. Cada lado do LP é um único sulco, em espiral.</p>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <section class="encarte" aria-labelledby="encarte-titulo">
+    <h2 id="encarte-titulo">Para ler com calma</h2>
+    <dl>
+      <div><dt>Tambor</dt><dd>A mesma pele dá sons diferentes. No centro, a batida é grave. Perto da borda, ela canta mais aguda.</dd></div>
+      <div><dt>Violão</dt><dd>A corda sozinha quase não se ouve. Quem dá volume é a caixa de madeira, que vibra junto.</dd></div>
+      <div><dt>Onda</dt><dd>O ar não viaja com o som. Cada pedacinho empurra o vizinho e volta para o lugar.</dd></div>
+      <div><dt>Alto-falante</dt><dd>Uma bobina e um ímã transformam corrente elétrica em movimento. O cone faz o resto.</dd></div>
+      <div><dt>Vinil</dt><dd>A agulha percorre o sulco a 33 rotações e um terço por minuto e treme com o desenho dele.</dd></div>
+      <div><dt>Songo</dt><dd>É um ritmo cubano dos anos 1970, ligado à banda Los Van Van e ao percussionista Changuito.</dd></div>
+    </dl>
+  </section>
+
+  <section class="toque" id="toque" aria-labelledby="toque-titulo">
+    <h2 id="toque-titulo">Agora toque você</h2>
+    <p>Bata nas peles<span class="so-teclado"> ou use as teclas A, S, D e F</span>.</p>
+    <div class="roda">
+      <button type="button" class="pele grave" data-som="grave"><span>Grave</span><kbd>A</kbd></button>
+      <button type="button" class="pele aberto" data-som="aberto"><span>Aberto</span><kbd>S</kbd></button>
+      <button type="button" class="pele tapa" data-som="tapa"><span>Tapa</span><kbd>D</kbd></button>
+      <button type="button" class="pele sino" data-som="sino"><span>Sino</span><kbd>F</kbd></button>
+    </div>
+    <button type="button" class="levada">Tocar a levada</button>
+    <p class="aviso" role="status"></p>
+  </section>
+</main>
+</body>
+</html>
